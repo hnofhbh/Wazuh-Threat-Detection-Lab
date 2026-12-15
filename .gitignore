@@ -1,0 +1,33 @@
+# Raw logs and captures
+*.evtx
+*.pcap
+*.pcapng
+*.log
+raw-logs/
+
+# Virtual machine files
+*.vmdk
+*.vmx
+*.vmem
+*.vmss
+*.nvram
+*.ova
+*.iso
+
+# Secrets: never commit
+.env
+*.pem
+*.key
+*credentials*
+*password*
+passwords.txt
+wordlist*.txt
+
+# Personal files
+*_CV*.pdf
+cv*.html
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
