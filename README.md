@@ -46,9 +46,10 @@ All machines are virtual machines that I own, running in VMware Workstation on a
 
 ## References
 
-- Tech Secured, "كيف تكتشف محاولات الاختراق على Windows باستخدام Wazuh؟" (2026):
-  https://www.youtube.com/watch?v=KTAqe2fJmsE
-- Wazuh documentation: https://documentation.wazuh.com/
+- Wazuh documentation — https://documentation.wazuh.com/
+- MITRE ATT&CK, T1110 – Brute Force — https://attack.mitre.org/techniques/T1110/
+- NIST SP 800-61 Rev. 2, *Computer Security Incident Handling Guide* — https://csrc.nist.gov/pubs/sp/800/61/r2/final
+- Microsoft, Windows Security audit events (4624 / 4625) — https://learn.microsoft.com/windows/security/threat-protection/auditing/event-4625
 
 ## Safety
 
