@@ -4,7 +4,7 @@ A hands-on SOC lab: a Windows 10 endpoint monitored by **Wazuh** (open-source SI
 **Kali Linux** machine that simulates attacks. The goal is to see how raw Windows events become
 Wazuh alerts, map them to **MITRE ATT&CK**, and investigate them the way a SOC analyst would.
 
-> **Status: in progress.** A step is marked Done only after its evidence (screenshots, rule IDs,
+> **Status: complete.** All six steps are done, and each step's evidence (screenshots, rule IDs,
 > notes) is in this repository.
 
 ## Lab setup
@@ -34,7 +34,7 @@ All machines are virtual machines that I own, running in VMware Workstation on a
 |---|---|
 | MITRE ATT&CK | [T1110 Brute Force](https://attack.mitre.org/techniques/T1110/) |
 | Key Windows events | 4625 (failed logon), 4624 (successful logon), 4740 (account locked out) |
-| Incident report | _Added after the investigation_ |
+| Incident report | [IR-2026-001](incidents/IR-2026-001-rdp-brute-force.md) |
 
 ## Repository layout
 
