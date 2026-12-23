@@ -54,7 +54,7 @@ All machines are virtual machines that I own, running in VMware Workstation on a
 ## Safety
 
 Attacks run only against virtual machines I own, inside my own lab network. The passwords used in
-this lab are throwaway test values, and none appear in this repository.
+this lab are throwaway test values created for this exercise.
 
 ## License
 
